@@ -1,1 +1,1 @@
-Zomi Dictionary
+www.ZomiDictionary.com
